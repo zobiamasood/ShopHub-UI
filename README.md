@@ -95,15 +95,6 @@ Please keep contributions focused on HTML/CSS improvements, accessibility, respo
 
 ---
 
-## Screenshot
-
-Replace the placeholder below with a screenshot of your build.
-
-![ShopHub Screenshot](assets/screenshot.png)
-
-Tip: create `assets/screenshot.png` from your browser capture and commit it.
-
----
 
 ## License
 
