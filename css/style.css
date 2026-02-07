@@ -1,0 +1,229 @@
+/* =======================
+   Navbar
+======================= */
+.navbar-nav .nav-link:hover {
+  color: #ff9800 !important;
+}
+
+.navbar-nav .nav-link.active {
+  color: #ff9800 !important;
+}
+
+/* Navbar Toggler */
+.navbar-toggler {
+  border-color: #ff9800;
+}
+
+.navbar-dark .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgb(255,152,0)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.navbar-toggler:hover,
+.navbar-toggler:focus {
+  background-color: rgba(255, 152, 0, 0.1);
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.25rem rgba(255,152,0,0.25);
+}
+
+/* =======================
+   Layout & Product Cards
+======================= */
+.product-card img {
+  object-fit: cover;
+  height: 250px;
+}
+
+.admin-sidebar {
+  min-height: 60vh;
+}
+
+/* Product Detail Section */
+.product-detail {
+  transition: all 0.3s ease-in-out;
+  margin-top: 2rem;
+  border: 2px solid #ff9800;
+  background-color: black;
+  color: white;
+}
+
+.product-detail img {
+  max-height: 400px;
+  object-fit: cover;
+}
+
+/* Hero Section */
+.hero-section {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+/* Features */
+.feature-box i {
+  font-size: 1.8rem;
+}
+
+.feature-box p {
+  margin-bottom: 0;
+}
+
+/* Icons & Logo */
+.logo-icon {
+  color: #ff9800;
+  font-size: 1.6rem;
+}
+
+.navbar-brand span {
+  color: #ff9800;
+}
+
+/* Carousel */
+#heroCarousel img {
+  height: 350px;
+  object-fit: contain;
+}
+
+/* Table Responsiveness */
+.table-responsive {
+  overflow-x: auto;
+}
+
+
+/* =======================
+   Buttons & Links
+======================= */
+.btn-primary {
+  background-color: #ff9800;
+  border-color: #ff9800;
+}
+
+.btn-primary:hover {
+  background-color: #e68900;
+  border-color: #e68900;
+}
+
+.btn-primary:focus {
+  background-color: #ff9800 !important;
+  border-color: #ff9800 !important;
+  color: #fff;
+}
+
+.btn-outline-primary {
+  color: #ff9800;
+  background-color: #fff;
+  border-color: #ff9800;
+}
+
+.btn-outline-primary:hover {
+  background-color: #ff9800;
+  color: #fff;
+  border-color: #ff9800;
+}
+
+/* Form Check */
+.form-check-input:checked {
+  background-color: #ff9800;
+  border-color: #ff9800;
+}
+
+/* Sort By Dropdown */
+.form-select {
+  border-color: #ff9800;
+}
+
+.form-select:focus {
+  border-color: #ff9800;
+  box-shadow: 0 0 0 0.25rem rgba(255,152,0,0.25);
+}
+
+/* =======================
+   Pagination
+======================= */
+.page-link {
+  color: #ff9800;
+}
+
+.page-link:hover {
+  color: #e68900;
+  background-color: #fff3e0;
+  border-color: #ff9800;
+}
+
+.page-item.active .page-link {
+  background-color: #ff9800;
+  border-color: #ff9800;
+  color: #fff;
+}
+
+.page-item.disabled .page-link {
+  color: #ffb74d;
+}
+
+
+/* =======================
+   Colors (Override Bootstrap Blue -> Orange)
+======================= */
+.text-primary {
+  color: #ff9800 !important;
+}
+
+.bg-primary {
+  background-color: #ff9800 !important;
+}
+
+.border-primary {
+  border-color: #ff9800 !important;
+}
+
+.list-group-item.active {
+  background-color: #fff3e0 !important;
+  border-color: #ff9800 !important;
+  color: #ff9800 !important;
+}
+
+/* Featured Products Heading */
+h2.fw-bold {
+  color: #ff9800;
+}
+.footer-text {
+  color: #ff9800;
+
+}
+/* =======================
+   Footer
+======================= */
+footer a {
+  transition: color 0.15s;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+/* =======================
+   Responsive / Media Queries
+======================= */
+@media (max-width: 576px) {
+
+  .product-card img {
+    height: 240px;
+  }
+
+  .hero-section .btn,
+  #product-details .btn {
+    margin-bottom: 0.8rem;
+  }
+
+  #products .h2 {
+    font-size: 10px;
+  }
+
+  #auth {
+    text-align: center;
+  }
+
+  #heroCarousel img {
+    height: 220px;
+  }
+}

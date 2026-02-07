@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products - ShopHub</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold" href="index.html">
+          <i class="fa-solid fa-store logo-icon me-2"></i>Shop<span>Hub</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="products.html">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="product-details.html">Product Details</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="auth.html">Login / Signup</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="admin.html">Admin</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Products -->
+    <section id="products" class="py-5">
+      <div class="container-fluid">
+        <div class="row">
+          <!-- Filters -->
+          <aside class="col-lg-3 col-md-4 mb-4">
+            <div class="card shadow-sm">
+              <div class="card-header bg-dark text-white fw-bold">Filters</div>
+              <div class="card-body">
+                <h6 class="fw-bold">Category</h6>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="electronics"
+                  /><label class="form-check-label" for="electronics">
+                    Electronics</label
+                  >
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="accessories"
+                  /><label class="form-check-label" for="accessories">
+                    Accessories</label
+                  >
+                </div>
+                <hr />
+                <h6 class="fw-bold">Price</h6>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="price"
+                    id="p1"
+                  /><label class="form-check-label" for="p1"> Under $50</label>
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="price"
+                    id="p2"
+                  /><label class="form-check-label" for="p2"> $50 - $100</label>
+                </div>
+                <hr />
+                <button class="btn btn-outline-secondary w-100 mt-2">
+                  Clear Filters
+                </button>
+              </div>
+            </div>
+          </aside>
+
+          <main class="col-lg-9 col-md-8">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <div>
+                <h2 class="mb-0 fw-bold">Featured Products</h2>
+                <small class="text-muted ms-2">Showing sample items</small>
+              </div>
+              <select class="form-select w-auto form-select-sm">
+                <option selected>Sort By</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+              </select>
+            </div>
+
+            <div class="row g-4">
+              <!-- Product 1 -->
+              <div class="col-lg-3 col-md-6">
+                <div class="card h-100 shadow-sm product-card">
+                  <img
+                    src="./assets/product1.jpg"
+                    class="card-img-top"
+                    alt="Wireless Headphones"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Wireless Headphones</h5>
+                    <p class="card-text text-muted small">Noise cancellation</p>
+                    <p class="fw-bold">$49.99</p>
+                    <a
+                      href="product-details.html#product-product1"
+                      class="btn btn-outline-primary w-100"
+                      >View Details</a
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 2 -->
+              <div class="col-lg-3 col-md-6">
+                <div class="card h-100 shadow-sm product-card">
+                  <img
+                    src="./assets/product2.jpg"
+                    class="card-img-top"
+                    alt="Rose gold smartwatch with square face displaying time 09:30, battery at 99%, and a glowing purple rose graphic on black screen. Pale pink silicone band wrapped around the side. Smaller companion smartwatch below showing listening status. Modern, elegant product display against white background."
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Smart Watch</h5>
+                    <p class="card-text text-muted small">Fitness tracking</p>
+                    <p class="fw-bold">$199.99</p>
+                    <a
+                      href="product-details.html#product-product2"
+                      class="btn btn-outline-primary w-100"
+                      >View Details</a
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 3 -->
+              <div class="col-lg-3 col-md-6">
+                <div class="card h-100 shadow-sm product-card">
+                  <img
+                    src="./assets/product3.jpg"
+                    class="card-img-top"
+                    alt="USB-C Cable"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">USB-C Cable</h5>
+                    <p class="card-text text-muted small">Fast charging</p>
+                    <p class="fw-bold">$9.99</p>
+                    <a
+                      href="product-details.html#product-product3"
+                      class="btn btn-outline-primary w-100"
+                      >View Details</a
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 4 -->
+              <div class="col-lg-3 col-md-6">
+                <div class="card h-100 shadow-sm product-card">
+                  <img
+                    src="./assets/product4.jpg"
+                    class="card-img-top"
+                    alt="Webcam HD"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Webcam HD</h5>
+                    <p class="card-text text-muted small">
+                      Crystal clear video
+                    </p>
+                    <p class="fw-bold">$79.99</p>
+                    <a
+                      href="product-details.html#product-product4"
+                      class="btn btn-outline-primary w-100"
+                      >View Details</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <nav class="mt-4" aria-label="page nav">
+              <ul class="pagination justify-content-center mb-0">
+                <li class="page-item disabled">
+                  <a class="page-link" href="#">Previous</a>
+                </li>
+                <li class="page-item active">
+                  <a class="page-link" href="#">1</a>
+                </li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item">
+                  <a class="page-link" href="#">Next</a>
+                </li>
+              </ul>
+            </nav>
+          </main>
+        </div>
+      </div>
+    </section>
+    <!-- Features -->
+    <section class="bg-light py-5">
+      <div class="container">
+        <div class="row text-center g-4">
+          <div class="col-md-4">
+            <div class="feature-box">
+              <h5 class="fw-bold mb-3">
+                <i class="fa-solid fa-truck-fast text-primary me-2"></i> Fast
+                Delivery
+              </h5>
+              <p>Delivered in 2-3 days</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-box">
+              <h5 class="fw-bold mb-3">
+                <i class="fa-solid fa-lock text-success me-2"></i> Secure
+                Payment
+              </h5>
+              <p>SSL protected</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-box">
+              <h5 class="fw-bold mb-3">
+                <i class="fa-solid fa-rotate-left text-warning me-2"></i> Easy
+                Returns
+              </h5>
+              <p>30-day money-back</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5 mt-5">
+      <div class="container">
+        <div class="row g-4 mb-4">
+          <div class="col-md-3">
+            <h6 class="fw-bold mb-3 footer-text">About ShopHub</h6>
+            <p class="small">Trusted online shopping.</p>
+          </div>
+          <div class="col-md-3">
+            <h6 class="fw-bold mb-3 footer-text">Quick Links</h6>
+            <ul class="list-unstyled small">
+              <li>
+                <a href="products.html" class="text-white-50 text-decoration-none"
+                  >Products</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-3">
+            <h6 class="fw-bold mb-3 footer-text">Customer Service</h6>
+            <ul class="list-unstyled small">
+              <li>
+                <a href="#" class="text-white-50 text-decoration-none">FAQ</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-3">
+            <h6 class="fw-bold mb-3 footer-text">Follow Us</h6>
+            <p class="small">
+              <a href="#" class="text-white-50 text-decoration-none me-2"
+                >Facebook</a
+              ><a href="#" class="text-white-50 text-decoration-none"
+                >Instagram</a
+              >
+            </p>
+          </div>
+        </div>
+        <hr class="bg-white-50" />
+        <div class="text-center">
+          <p class="small mb-0">&copy; 2026 ShopHub. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
